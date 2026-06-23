@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color palette */
+  --color-obsidian:     #1a1a2e;
+  --color-obsidian-deep:#0f0f1a;
+  --color-obsidian-mid: #16213e;
+  --color-goose-gray:   #8a9bb0;
+  --color-steampunk:    #b8860b;
+  --color-steampunk-lt: #d4a017;
+  --color-ash-brown:    #6b4c3b;
+  --color-ash-brown-lt: #8b6555;
+  --color-white-gray:   #d8d8e0;
+  --color-white-soft:   #f0eff5;
+
+  /* Typography */
+  --font-display: "Cinzel Decorative", "Cinzel", serif;
+  --font-body:    "Crimson Text", "Georgia", serif;
+  --font-accent:  "Cormorant Garamond", serif;
+}
+
+/* Base */
+body {
+  background-color: var(--color-obsidian-deep);
+  color: var(--color-white-gray);
+  font-family: var(--font-body);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-obsidian-deep); }
+::-webkit-scrollbar-thumb { background: var(--color-ash-brown); border-radius: 3px; }
+
+/* Hero title glow */
+.title-glow {
+  text-shadow:
+    0 0 20px rgba(184, 134, 11, 0.6),
+    0 0 40px rgba(184, 134, 11, 0.3),
+    0 0 80px rgba(184, 134, 11, 0.15);
+}
+
+
+/* Section divider */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-ash-brown), transparent);
+}
+
+/* Gallery frame */
+.gallery-frame {
+  border: 2px solid var(--color-ash-brown);
+  box-shadow:
+    0 0 0 1px var(--color-ash-brown-lt),
+    inset 0 0 0 2px var(--color-obsidian-deep),
+    0 4px 24px rgba(107, 76, 59, 0.4);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.gallery-frame:hover {
+  box-shadow:
+    0 0 0 1px var(--color-steampunk-lt),
+    inset 0 0 0 2px var(--color-obsidian-deep),
+    0 8px 32px rgba(184, 134, 11, 0.35);
+  transform: translateY(-3px);
+}
+
+/* Section card */
+.section-card {
+  background: linear-gradient(135deg, rgba(22, 33, 62, 0.8), rgba(26, 26, 46, 0.9));
+  border: 1px solid rgba(107, 76, 59, 0.3);
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+/* Biodata row */
+.bio-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(107, 76, 59, 0.2);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+}
+.bio-label {
+  color: var(--color-steampunk-lt);
+  min-width: 160px;
+  font-style: italic;
+}
+.bio-value {
+  color: var(--color-white-gray);
+}
+
+/* OC card */
+.oc-card {
+  background: rgba(15, 15, 26, 0.7);
+  border-left: 3px solid var(--color-ash-brown);
+  padding: 1rem 1.25rem;
+  border-radius: 0 0.375rem 0.375rem 0;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.oc-card:hover {
+  border-left-color: var(--color-steampunk-lt);
+  background: rgba(22, 33, 62, 0.8);
+}
+.oc-name {
+  font-family: var(--font-accent);
+  font-size: 1.2rem;
+  color: var(--color-steampunk-lt);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}

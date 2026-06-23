@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ririn's Website</title>
+
+  <!-- Google Fonts: Gothic / Creative typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS V4 -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="min-h-screen antialiased">
+
+  <!-- ═══════════════════════════════════════════
+       HERO / TITLE
+  ════════════════════════════════════════════ -->
+  <header class="relative flex flex-col items-center justify-center text-center px-6 py-24 overflow-hidden"
+          style="background: radial-gradient(ellipse at 50% 0%, rgba(107,76,59,0.18) 0%, rgba(15,15,26,0) 70%), linear-gradient(180deg, #0f0f1a 0%, #1a1a2e 100%);">
+
+    <!-- Decorative corner marks -->
+    <span class="absolute top-6 left-8 text-2xl" style="color: var(--color-ash-brown); font-family: var(--font-display); opacity: 0.5;">✦</span>
+    <span class="absolute top-6 right-8 text-2xl" style="color: var(--color-ash-brown); font-family: var(--font-display); opacity: 0.5;">✦</span>
+    <span class="absolute bottom-6 left-8 text-2xl" style="color: var(--color-ash-brown); font-family: var(--font-display); opacity: 0.5;">✦</span>
+    <span class="absolute bottom-6 right-8 text-2xl" style="color: var(--color-ash-brown); font-family: var(--font-display); opacity: 0.5;">✦</span>
+
+    <!-- Subtitle tag -->
+    <p class="mb-4 tracking-[0.35em] uppercase text-xs font-semibold"
+       style="color: var(--color-white-gray); font-family: var(--font-body);">
+      — Artist Portfolio —
+    </p>
+
+    <!-- Main title -->
+    <h1 class="title-glow text-5xl sm:text-6xl md:text-7xl font-black leading-tight mb-4"
+        style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+      Ririn's
+    </h1>
+    <h1 class="title-glow text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6"
+        style="font-family: var(--font-display); color: var(--color-white-soft);">
+      Website
+    </h1>
+
+    <!-- Welcome line -->
+    <p class="max-w-xl text-lg italic leading-relaxed"
+       style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+      "Hello everyone, welcome to my beta website — a small corner for art, stories, and original worlds."
+    </p>
+
+    <!-- Ornament line -->
+    <div class="mt-10 flex items-center gap-3" style="color: var(--color-ash-brown);">
+      <span class="text-lg">⸻</span>
+      <span style="font-family: var(--font-display); font-size: 1.1rem;">✧</span>
+      <span class="text-lg">⸻</span>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION / TABLE OF CONTENTS
+  ════════════════════════════════════════════ -->
+  <nav class="max-w-2xl mx-auto px-6 py-8">
+    <div class="section-card text-center">
+      <h2 class="text-xl font-bold mb-5 tracking-widest uppercase"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt); letter-spacing: 0.2em;">
+        ✦ Daftar Isi ✦
+      </h2>
+      <ol class="space-y-2 text-base" style="font-family: var(--font-accent); color: var(--color-goose-gray);">
+        <li><a href="#who" class="hover:underline transition-colors" style="color: var(--color-white-gray);">I &nbsp;— Who's Ririn?</a></li>
+        <li><a href="#biodata" class="hover:underline transition-colors" style="color: var(--color-white-gray);">II &nbsp;— Biodata</a></li>
+        <li><a href="#focus" class="hover:underline transition-colors" style="color: var(--color-white-gray);">III — Ririn's Content Focus</a></li>
+        <li><a href="#oc" class="hover:underline transition-colors" style="color: var(--color-white-gray);">IV — Ririn's Original Characters</a></li>
+        <li><a href="#gallery" class="hover:underline transition-colors" style="color: var(--color-white-gray);">V &nbsp;— Mini Gallery</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       MAIN CONTENT
+  ════════════════════════════════════════════ -->
+  <main class="max-w-3xl mx-auto px-6 pb-20 space-y-16">
+
+    <!-- ── WHO'S RIRIN ── -->
+    <section id="who">
+      <div class="ornament-divider">
+        <span style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 1.25rem;">I</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+        Who's Ririn?
+      </h2>
+      <div class="section-card space-y-4 text-base leading-relaxed"
+           style="font-family: var(--font-body); color: var(--color-white-gray);">
+        <p>
+          Ririn adalah seorang artist yang dikenal dengan rambut orange &amp; gaya rambut ponytail samping.
+          Memiliki minat menggambar &amp; membuat animasi singkat untuk para original character-nya agar lebih hidup.
+          Memiliki lebih dari satu artstyle merupakan salah satu kemampuannya, selain membuat banyak original character
+          &amp; membuat world building yang serius untuk para original character-nya.
+          Pernah mengikuti banyak lomba dari berbagai organisasi, namun hanya memenangkan satu perlombaan.
+        </p>
+        <p style="color: var(--color-goose-gray);">
+          Sebelumnya hanya bentuk human persona dari logo kucing orennya.
+          Desain karakter yang terinspirasi dari karakter novel komik anak-anak.
+          Direncanakan memiliki 2 partner, namun hanya Ririn saja yang bertahan pada masing-masing akun sosial media
+          yang telah diluncurkan.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── BIODATA ── -->
+    <section id="biodata">
+      <div class="ornament-divider">
+        <span style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 1.25rem;">II</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+        Biodata
+      </h2>
+      <div class="section-card">
+        <div class="bio-row"><span class="bio-label">Nama lengkap</span><span class="bio-value">Chiki Ririn</span></div>
+        <div class="bio-row"><span class="bio-label">Nama panggilan</span><span class="bio-value">Ririn, Chirin, Chiririn</span></div>
+        <div class="bio-row"><span class="bio-label">Jenis kelamin</span><span class="bio-value">Perempuan</span></div>
+        <div class="bio-row"><span class="bio-label">Pronouns</span><span class="bio-value">She / Her</span></div>
+        <div class="bio-row"><span class="bio-label">Umur</span><span class="bio-value" style="color: var(--color-goose-gray);">??</span></div>
+        <div class="bio-row"><span class="bio-label">MBTI</span><span class="bio-value">INTJ</span></div>
+        <div class="bio-row"><span class="bio-label">Bahasa</span><span class="bio-value">Indonesia, English</span></div>
+        <div class="bio-row" style="border-bottom: none;">
+          <span class="bio-label">Hobi</span>
+          <span class="bio-value">Menggambar, animasi, menulis cerita, membaca buku, bermain game, menonton anime, mendengarkan musik, dsb.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTENT FOCUS ── -->
+    <section id="focus">
+      <div class="ornament-divider">
+        <span style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 1.25rem;">III</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+        Ririn's Content Focus
+      </h2>
+      <div class="section-card grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="flex items-start gap-3">
+          <span style="color: var(--color-steampunk); margin-top: 3px;">✦</span>
+          <span style="font-family: var(--font-body); color: var(--color-white-gray);">Original Characters illustrations &amp; lore</span>
+        </div>
+        <div class="flex items-start gap-3">
+          <span style="color: var(--color-steampunk); margin-top: 3px;">✦</span>
+          <span style="font-family: var(--font-body); color: var(--color-white-gray);">Fanart</span>
+        </div>
+        <div class="flex items-start gap-3">
+          <span style="color: var(--color-steampunk); margin-top: 3px;">✦</span>
+          <span style="font-family: var(--font-body); color: var(--color-white-gray);">Animation reels</span>
+        </div>
+        <div class="flex items-start gap-3">
+          <span style="color: var(--color-steampunk); margin-top: 3px;">✦</span>
+          <span style="font-family: var(--font-body); color: var(--color-white-gray);">Challenges</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ORIGINAL CHARACTERS ── -->
+    <section id="oc">
+      <div class="ornament-divider">
+        <span style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 1.25rem;">IV</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-2"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+        Original Characters
+      </h2>
+      <p class="mb-6 italic" style="font-family: var(--font-accent); color: var(--color-goose-gray);">
+        70+ karakter original — kebanyakan terinspirasi dari orang-orang nyata.
+      </p>
+      <div class="space-y-3">
+        <div class="oc-card">
+          <div class="oc-name">Ai (Airin)</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seorang gadis menengah pertama yang dikenal aktif &amp; pecinta kucing. Berasal dari original world <em style="color: var(--color-white-gray);">"Geng Elite"</em>.
+          </p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-name">Reika</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seorang anak perempuan yang selalu bersama 2 sahabatnya. Ia adalah anak yang ceria &amp; ramah.
+          </p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-name">Miranda</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seorang gadis penyihir yang merupakan cucu dari penyihir legendaris. Ia dan teman-temannya berusaha mencari 7 permata untuk menghentikan penyihir bayangan yang jahat.
+          </p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-name">Langit</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seorang siswa menengah pertama yang satu sekolah dengan Ai. Ia ingin menjadi terkenal seperti kakaknya, sehingga bergabung dengan geng elite.
+          </p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-name">Gale</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seorang pemuda menengah pertama dari Kanada. Pendiam &amp; memiliki sedikit teman dekat — hingga suatu project mengubahnya.
+          </p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-name">Alien Cat</div>
+          <p style="font-family: var(--font-body); color: var(--color-goose-gray); font-size: 0.95rem;">
+            Seekor kucing putih yang memiliki kekuatan aneh. Bahkan pemiliknya, Dannis, tidak tahu harus bagaimana.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MINI GALLERY ── -->
+    <section id="gallery">
+      <div class="ornament-divider">
+        <span style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 1.25rem;">V</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-8"
+          style="font-family: var(--font-display); color: var(--color-steampunk-lt);">
+        Mini Gallery
+      </h2>
+
+      <!-- 2-column grid -->
+      <div class="grid grid-cols-2 gap-5">
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="Character Illustration.png" alt="Character Illustration"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Character Illustration
+          </figcaption>
+        </figure>
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="Human Illustration.png" alt="Commission 1"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Commission I
+          </figcaption>
+        </figure>
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="Birthday Illustration.png" alt="Commission 2"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Commission II
+          </figcaption>
+        </figure>
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="Lomba Character Design.png" alt="Lomba Character Design UPN"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Lomba Character Design — UPN
+          </figcaption>
+        </figure>
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="SPILL Pin Design.png" alt="Desain Pin Ekskul SPILL"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Desain Pin Ekskul SPILL
+          </figcaption>
+        </figure>
+
+        <figure class="flex flex-col gap-2">
+          <div class="gallery-frame overflow-hidden rounded-sm">
+            <img src="Illustrasi Tugas Poster.png" alt="Illustrasi Tugas Poster"
+                 class="w-full h-56 object-cover block" />
+          </div>
+          <figcaption class="text-center text-xs italic"
+                      style="color: var(--color-goose-gray); font-family: var(--font-accent);">
+            Illustrasi Tugas Poster
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer class="text-center py-12 px-6"
+          style="border-top: 1px solid rgba(107,76,59,0.25);">
+    <p class="text-lg italic" style="font-family: var(--font-display); color: var(--color-steampunk-lt); font-size: 0.95rem;">
+      ✦ Terima kasih telah membaca sampai habis ✦
+    </p>
+    <p class="mt-2 text-sm" style="font-family: var(--font-body); color: var(--color-goose-gray);">
+      Semoga hari kalian menyenangkan.
+    </p>
+  </footer>
+
+</body>
+</html>
